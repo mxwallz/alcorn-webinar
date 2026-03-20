@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!--
+    HEADLINE VARIANTS (A/B TEST)
+    Variant A (active): "What Growing Companies Get Wrong About Immigration Before It Costs Them Someone Good"
+    Variant B (swap in): "The Immigration Mistake Funded Startups Make When They're Trying to Keep Their Best People"
+  -->
+
+  <title>Free Webinar | Alcorn Immigration Law</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: '#080808',
+            surface: '#101010',
+            border: '#1e1e1e',
+            red: { brand: '#c41230', hover: '#a30e27' },
+            text: { primary: '#ffffff', secondary: '#9ca3af', muted: '#6b7280' }
+          },
+          fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Playfair Display', 'serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background: #080808; font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+    html { scroll-behavior: smooth; }
+    .divider { height: 1px; background: #1e1e1e; }
+    .form-input {
+      width: 100%; background: #080808; border: 1px solid #2a2a2a; border-radius: 6px;
+      padding: 11px 14px; font-size: 14px; color: #fff; outline: none; transition: border-color 0.15s;
+    }
+    .form-input::placeholder { color: #4b5563; }
+    .form-input:focus { border-color: #c41230; }
+    .form-select {
+      width: 100%; background: #080808; border: 1px solid #2a2a2a; border-radius: 6px;
+      padding: 11px 14px; font-size: 14px; color: #fff; outline: none; transition: border-color 0.15s;
+      appearance: none; cursor: pointer;
+    }
+    .form-select:focus { border-color: #c41230; }
+    .form-select option { background: #111; color: #fff; }
+    .check-item::before {
+      content: '';
+      display: inline-block; width: 16px; height: 16px; border-radius: 50%;
+      background: rgba(196,18,48,0.15); border: 1px solid rgba(196,18,48,0.4);
+      flex-shrink: 0; margin-top: 2px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none'%3E%3Cpath d='M2.5 6l2.5 2.5 4.5-5' stroke='%23c41230' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat; background-position: center; background-size: 10px;
+    }
+    .x-item::before {
+      content: '';
+      display: inline-block; width: 16px; height: 16px; border-radius: 50%;
+      background: rgba(75,85,99,0.2); border: 1px solid #2a2a2a;
+      flex-shrink: 0; margin-top: 2px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none'%3E%3Cpath d='M3.5 3.5l5 5M8.5 3.5l-5 5' stroke='%236b7280' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat; background-position: center; background-size: 9px;
+    }
+    .trust-logo { opacity: 0.35; filter: grayscale(1); transition: opacity 0.2s; }
+    .trust-logo:hover { opacity: 0.55; }
+  </style>
+</head>
+<body class="text-white">
+
+  <!-- Nav -->
+  <nav class="border-b border-border">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-white font-semibold text-sm tracking-wide uppercase">Alcorn Immigration Law</span>
+      </div>
+      <div class="hidden sm:flex items-center gap-2 text-text-muted text-xs">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+        Secure registration
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-14 items-start">
+
+        <!-- Left: Copy -->
+        <div>
+          <div class="inline-flex items-center gap-2 bg-red-brand/10 border border-red-brand/25 rounded-full px-4 py-1.5 mb-8">
+            <span class="w-1.5 h-1.5 rounded-full bg-red-brand"></span>
+            <span class="text-red-brand text-xs font-medium tracking-wide uppercase">Free Live Webinar</span>
+          </div>
+
+          <!-- Variant A headline (swap class to hidden to test Variant B) -->
+          <h1 class="text-3xl md:text-4xl font-serif font-semibold leading-tight mb-6 text-white">
+            What Growing Companies Get Wrong About Immigration Before It Costs Them Someone Good
+          </h1>
+
+          <!-- Variant B headline (uncomment to A/B test) -->
+          <!--
+          <h1 class="text-3xl md:text-4xl font-serif font-semibold leading-tight mb-6 text-white">
+            The Immigration Mistake Funded Startups Make When They're Trying to Keep Their Best People
+          </h1>
+          -->
+
+          <p class="text-text-secondary text-base leading-relaxed mb-10">
+            A free 60-minute session for HR Directors, People Ops leads, and startup operators managing — or about to manage — international employees.
+          </p>
+
+          <!-- What you'll walk away with -->
+          <div class="mb-10">
+            <p class="text-white text-xs font-semibold uppercase tracking-widest mb-5">What you'll walk away with</p>
+            <div class="space-y-4">
+              <div class="flex gap-3 check-item">
+                <div></div>
+                <p class="text-text-secondary text-sm leading-relaxed">The filing timelines most HR teams don't find out about until an employee is already at risk</p>
+              </div>
+              <div class="flex gap-3 check-item">
+                <div></div>
+                <p class="text-text-secondary text-sm leading-relaxed">Why "we've done this before" is often more dangerous than starting fresh — and how to find out which situation you're in</p>
+              </div>
+              <div class="flex gap-3 check-item">
+                <div></div>
+                <p class="text-text-secondary text-sm leading-relaxed">The visa categories your employees may qualify for that your current counsel hasn't mentioned</p>
+              </div>
+              <div class="flex gap-3 check-item">
+                <div></div>
+                <p class="text-text-secondary text-sm leading-relaxed">What to do when you miss the H-1B lottery — the real options, not the vague reassurances</p>
+              </div>
+              <div class="flex gap-3 check-item">
+                <div></div>
+                <p class="text-text-secondary text-sm leading-relaxed">How to build a 12-month immigration calendar so nothing catches you off guard mid-review cycle</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event meta -->
+          <div class="flex flex-wrap gap-6 text-sm text-text-muted">
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/></svg>
+              [DATE] · [TIME] EST
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              60 minutes + live Q&A
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0H3"/></svg>
+              Zoom — link sent on confirmation
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="md:sticky md:top-8">
+          <div class="bg-surface border border-border rounded-2xl p-8">
+            <p class="text-white font-semibold text-lg mb-1">Reserve your spot</p>
+            <p class="text-text-muted text-sm mb-7">Seats are limited. You'll receive the link and a pre-session brief in your confirmation email.</p>
+
+            <form action="#" method="POST" class="space-y-4">
+              <div>
+                <label class="block text-xs font-medium text-text-secondary mb-1.5">First name</label>
+                <input type="text" name="first_name" placeholder="Jane" class="form-input" required>
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-text-secondary mb-1.5">Work email</label>
+                <input type="email" name="email" placeholder="jane@company.com" class="form-input" required>
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-text-secondary mb-1.5">Company name</label>
+                <input type="text" name="company" placeholder="Acme Inc." class="form-input" required>
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-text-secondary mb-1.5">Company size</label>
+                <div class="relative">
+                  <select name="company_size" class="form-select" required>
+                    <option value="" disabled selected>Select headcount</option>
+                    <option value="1-10">1–10 employees</option>
+                    <option value="11-50">11–50 employees</option>
+                    <option value="51-200">51–200 employees</option>
+                    <option value="201-500">201–500 employees</option>
+                    <option value="500+">500+ employees</option>
+                  </select>
+                  <div class="absolute inset-y-0 right-3 flex items-center pointer-events-none">
+                    <svg class="w-4 h-4 text-text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                  </div>
+                </div>
+              </div>
+              <button type="submit" class="w-full bg-red-brand hover:bg-red-hover text-white font-semibold py-3.5 rounded-lg transition text-sm mt-2">
+                Reserve My Spot
+              </button>
+            </form>
+
+            <p class="text-text-muted text-xs mt-5 text-center leading-relaxed">
+              No spam. One confirmation email, one reminder, and the session recording if you can't make it live.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust bar -->
+  <section class="py-10 border-y border-border">
+    <div class="max-w-5xl mx-auto px-6">
+      <p class="text-center text-xs text-text-muted uppercase tracking-widest mb-7">Sophie Alcorn has been featured in</p>
+      <div class="flex flex-wrap items-center justify-center gap-10">
+        <span class="trust-logo text-white text-sm font-bold tracking-tighter">TechCrunch</span>
+        <span class="trust-logo text-white text-sm font-bold tracking-tight">Forbes</span>
+        <span class="trust-logo text-white text-sm font-bold">Business Insider</span>
+        <span class="trust-logo text-white text-sm font-bold tracking-wide">Wired</span>
+        <span class="trust-logo text-white text-sm font-bold tracking-tight">VentureBeat</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who this is for -->
+  <section class="py-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <p class="text-red-brand text-xs tracking-widest uppercase font-medium mb-3">Self-selection</p>
+        <h2 class="text-2xl md:text-3xl font-serif font-semibold">Who this session is built for</h2>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6">
+
+        <!-- Right fit -->
+        <div class="bg-surface border border-border rounded-2xl p-8">
+          <div class="flex items-center gap-2 mb-6">
+            <div class="w-5 h-5 rounded-full bg-red-brand/15 border border-red-brand/30 flex items-center justify-center">
+              <svg class="w-3 h-3 text-red-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+            </div>
+            <h3 class="text-white font-semibold text-sm">This is for you if...</h3>
+          </div>
+          <div class="space-y-4">
+            <div class="flex gap-3 check-item">
+              <div></div>
+              <p class="text-text-secondary text-sm leading-relaxed">You're an HR Director, People Ops lead, or COO at a Series A–C company with international employees on your team</p>
+            </div>
+            <div class="flex gap-3 check-item">
+              <div></div>
+              <p class="text-text-secondary text-sm leading-relaxed">You've sponsored at least one visa — or you're about to — and you're not confident you know everything you should</p>
+            </div>
+            <div class="flex gap-3 check-item">
+              <div></div>
+              <p class="text-text-secondary text-sm leading-relaxed">An employee has asked you "am I going to be okay?" and you didn't have a fully confident answer</p>
+            </div>
+            <div class="flex gap-3 check-item">
+              <div></div>
+              <p class="text-text-secondary text-sm leading-relaxed">You want to understand your options before your immigration attorney tells you what they are</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Not a fit -->
+        <div class="bg-surface border border-border rounded-2xl p-8">
+          <div class="flex items-center gap-2 mb-6">
+            <div class="w-5 h-5 rounded-full bg-gray-800 border border-gray-700 flex items-center justify-center">
+              <svg class="w-3 h-3 text-text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+            </div>
+            <h3 class="text-text-muted font-semibold text-sm">This is not for you if...</h3>
+          </div>
+          <div class="space-y-4">
+            <div class="flex gap-3 x-item">
+              <div></div>
+              <p class="text-text-muted text-sm leading-relaxed">You're an individual looking for help with your own visa or immigration situation</p>
+            </div>
+            <div class="flex gap-3 x-item">
+              <div></div>
+              <p class="text-text-muted text-sm leading-relaxed">Your company has fewer than 10 employees and hasn't begun sponsoring anyone yet</p>
+            </div>
+            <div class="flex gap-3 x-item">
+              <div></div>
+              <p class="text-text-muted text-sm leading-relaxed">You're looking for a free consultation — this is an educational session, not a case review</p>
+            </div>
+            <div class="flex gap-3 x-item">
+              <div></div>
+              <p class="text-text-muted text-sm leading-relaxed">You already have a fully staffed immigration team and established internal process</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider max-w-4xl mx-auto"></div>
+
+  <!-- Speaker -->
+  <section class="py-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-14 items-center">
+        <div class="bg-surface border border-border rounded-2xl aspect-[4/5] flex items-center justify-center text-text-muted text-sm">
+          [Sophie photo]
+        </div>
+        <div>
+          <p class="text-red-brand text-xs tracking-widest uppercase font-medium mb-4">Your host</p>
+          <h2 class="text-2xl md:text-3xl font-serif font-semibold mb-2">Sophie Alcorn</h2>
+          <p class="text-text-muted text-sm mb-6">Founder, Alcorn Immigration Law</p>
+          <div class="space-y-4 text-text-secondary text-sm leading-relaxed">
+            <p>Sophie has spent over a decade advising funded startups, public companies, and high-growth teams on immigration strategy. She works with the companies other firms send away.</p>
+            <p>Her clients include technical founders, late-stage operators, and the HR teams trying to keep international talent from falling through cracks in the system.</p>
+            <p class="text-white font-medium">She writes the "Ask Sophie" immigration column for TechCrunch and has advised thousands of companies on the exact scenarios this session covers.</p>
+          </div>
+          <div class="mt-8 flex gap-6">
+            <div><div class="text-xl font-bold text-white">10+</div><div class="text-xs text-text-muted mt-0.5">Years advising startups</div></div>
+            <div><div class="text-xl font-bold text-white">1,000+</div><div class="text-xs text-text-muted mt-0.5">Companies advised</div></div>
+            <div><div class="text-xl font-bold text-white">TechCrunch</div><div class="text-xs text-text-muted mt-0.5">Weekly column</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider max-w-4xl mx-auto"></div>
+
+  <!-- Bottom CTA -->
+  <section class="py-20">
+    <div class="max-w-2xl mx-auto px-6 text-center">
+      <p class="text-red-brand text-xs tracking-widest uppercase font-medium mb-4">One more thing</p>
+      <h2 class="text-2xl md:text-3xl font-serif font-semibold mb-4">Spots are limited to keep Q&A useful.</h2>
+      <p class="text-text-secondary text-sm leading-relaxed mb-10">
+        This isn't a webinar with 500 people and no real access. Sophie takes questions live. The smaller the room, the more useful the session — which is why registration closes when it's full.
+      </p>
+      <a href="#" onclick="document.querySelector('.form-input').focus(); return false;" class="inline-flex items-center gap-3 bg-red-brand hover:bg-red-hover text-white font-semibold px-8 py-4 rounded-full transition text-sm">
+        Register Now — It's Free
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      </a>
+      <p class="text-text-muted text-xs mt-5">No cost. No pitch. One hour that changes how your team handles this.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-border py-8">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-text-muted text-xs">
+      <span>Alcorn Immigration Law · All rights reserved</span>
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-white transition">Privacy Policy</a>
+        <a href="#" class="hover:text-white transition">Terms</a>
+        <a href="#" class="hover:text-white transition">alcornimmigrationlaw.com</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
